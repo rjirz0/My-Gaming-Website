@@ -1,0 +1,6 @@
+{
+  "name": "Roblox Horror Loading Screen",
+  "description": "An interactive Roblox horror game starting menu and loading screen, featuring a dark, flickering atmosphere, Web Audio synthesized creepy ambient sound effects, a randomly glitching progress bar, play button, and settings/credits options.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
